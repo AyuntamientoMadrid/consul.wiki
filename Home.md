@@ -59,13 +59,13 @@ bin/rails c preproduction
 Check current status with:  https://github.com/AyuntamientoMadrid/consul/compare/master...consul:master
 
 Ensure you have a **consul** remote like:
-```
-$ git remote -v
-consul	git@github.com:consul/consul.git (fetch)
-consul	git@github.com:consul/consul.git (push)
-origin	git@github.com:AyuntamientoMadrid/consul.git (fetch)
-origin	git@github.com:AyuntamientoMadrid/consul.git (push)
-```
+
+> $ git remote -v<br/>
+> consul	git@github.com:consul/consul.git (fetch)<br/>
+> consul	git@github.com:consul/consul.git (push)<br/>
+> origin	git@github.com:AyuntamientoMadrid/consul.git (fetch)<br/>
+> origin	git@github.com:AyuntamientoMadrid/consul.git (push)
+
 1. Create new branch from master and merge consul's master branch: 
 ```bash
 git checkout master
