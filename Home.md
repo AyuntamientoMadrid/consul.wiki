@@ -80,3 +80,5 @@ git merge consul/master
 4. After merge, go to production by merging master to stable:
   https://github.com/AyuntamientoMadrid/consul/compare/stable...master
 
+## Refresh sitemap
+`rake sitemap:refresh:no_ping`
