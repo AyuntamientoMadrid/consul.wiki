@@ -1,0 +1,82 @@
+Welcome to the Madrid's Consul wiki!
+
+## Test localhost on mobile/tablet
+
+1. Check your computer IP (i.e. 192.168.1.1)
+2. Launch rails server `rails server -b 192.168.1.1`
+3. On your device open `http://192.168.1.1:3000` and test
+
+## Upload file to shared folder across preproduction or production servers
+
+For a given FILENAME, FOLDERS structure, and ENV (decidepre/decidepro)
+1. Create the FOLDERS structure
+```bash
+ssh ENV
+cd participacion/shared/public/system
+mkdir FOLDERS
+```
+
+2. Upload file 
+```bash
+scp FILENAME.pdf deploy@ENV:/aytomad/app/participa/participacion/shared/public/system/FOLDERS/FILENAME.pdf
+```
+
+## Deploy
+
+If you get an error while trying to ssh a server, you may have to ssh the proxy again:
+```bash
+ssh decideproxy ssh-add
+```
+
+To do a deploy to an ENV (preproduction/production):
+1. Cleanup releases 
+```bash
+cap ENV deploy:cleanup
+```
+2. Run the deploy script (preproduction will deploy **master** branch, production will deploy **stable**)
+```bash
+cap ENV deploy
+```
+
+To deploy an specific branch to an ENV:
+```bash
+cap ENV deploy branch=BRANCH_NAME
+```
+
+## Execute Rakes on servers
+```bash
+bin/rake csv:export RAILS_ENV=preproduction
+```
+
+## Execute Rails Console
+```bash
+ssh decidepre
+cd participacion/current
+bin/rails c preproduction
+```
+
+## Consul => Madrid pull
+Check current status with:  https://github.com/AyuntamientoMadrid/consul/compare/master...consul:master
+
+Ensure you have a **consul** remote like:
+```
+$ git remote -v
+consul	git@github.com:consul/consul.git (fetch)
+consul	git@github.com:consul/consul.git (push)
+origin	git@github.com:AyuntamientoMadrid/consul.git (fetch)
+origin	git@github.com:AyuntamientoMadrid/consul.git (push)
+```
+1. Create new branch from master and merge consul's master branch: 
+```bash
+git checkout master
+git pull
+git checkout -b consul_pull
+git fetch consul
+git merge consul/master
+```
+2. Fix any merge conflicts, and `git push`
+3. Fill PR description with included Consul's PR links
+  https://github.com/AyuntamientoMadrid/consul/compare/master...consul_pull
+4. After merge, go to production by merging master to stable:
+  https://github.com/AyuntamientoMadrid/consul/compare/stable...master
+
