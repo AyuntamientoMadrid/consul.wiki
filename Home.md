@@ -85,18 +85,20 @@ git merge consul/master
 
 ## Ask for help to IAM (Informática Ayuntamiento de Madrid)
 
-Regarding databases
+### Regarding databases:
   admindb@madrid.es
 
-Regarding new requests
+### Regarding new requests
   iampeticiones@madrid.es
 
-Regarding malfunctions
+### Regarding malfunctions
   Centro de atención de Incidencias de Informática y Comunicaciones del Ayuntamiento de Madrid (SICAM) 
   
+  ```
   Phone: 
   33033 if calling from within a Government building
   915133033 if calling from outside a Government building
 
   Officing hours:
   07:30 - 22.00 Monday to Friday
+  ```
