@@ -23,7 +23,7 @@ scp FILENAME.pdf deploy@ENV:/aytomad/app/participa/participacion/shared/public/s
 
 ## Deploy
 
-If you get an error while trying to ssh a server, you may have to ssh the proxy again:
+If you get an error while trying to ssh a server or do a capistrano deployment, you may have to ssh the proxy again:
 ```bash
 ssh decideproxy ssh-add
 ```
