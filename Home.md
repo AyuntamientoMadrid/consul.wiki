@@ -75,9 +75,9 @@ git fetch consul
 git merge consul/master
 ```
 2. Fix any merge conflicts, and `git push`
-3. Fill PR description with included Consul's PR links
+3. Fill PR description with included Consul's PR links and `Consul pull ⬇️` title
   https://github.com/AyuntamientoMadrid/consul/compare/master...consul_pull
-4. After merge, go to production by merging master to stable:
+4. After merging that PR, open a new one from master to stable with title `Deploy to Pro 🚀`:
   https://github.com/AyuntamientoMadrid/consul/compare/stable...master
 
 ## Refresh sitemap
