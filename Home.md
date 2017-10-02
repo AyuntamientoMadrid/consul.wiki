@@ -70,13 +70,13 @@ Ensure you have a **consul** remote like:
 ```bash
 git checkout master
 git pull
-git checkout -b consul_pull
+git checkout -b upstream
 git fetch consul
 git merge consul/master
 ```
 2. Fix any merge conflicts, and `git push`
 3. Fill PR description with included Consul's PR links and `Consul pull ⬇️` title
-  https://github.com/AyuntamientoMadrid/consul/compare/master...consul_pull
+  https://github.com/AyuntamientoMadrid/consul/compare/master...upstream
 4. After merging that PR, open a new one from master to stable with title `Deploy to Pro 🚀`:
   https://github.com/AyuntamientoMadrid/consul/compare/stable...master
 
