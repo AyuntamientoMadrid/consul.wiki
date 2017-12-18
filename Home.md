@@ -91,6 +91,10 @@ git merge consul/master
 ### Regarding new requests
   iampeticiones@madrid.es
 
+### Regarding adding public ssh keys to servers
+  servidorvirtualiam@madrid.es
+  with carbon copy to tecnoiamwebsolicitud@madrid.es
+
 ### Regarding malfunctions
   Centro de atención de Incidencias de Informática y Comunicaciones del Ayuntamiento de Madrid (SICAM) 
   
