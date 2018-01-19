@@ -1,0 +1,12 @@
+## ⚠️  THIS IS A DRAFT!
+
+Tengo que escribir un checklist de pasos para crear y revisar un PR, pero en general creo que sabeis la mayoría:
+- Revisa con rubocop los ficheros que has tocado (mejor si es sólo las lineas que has modificado
+- Revisa el Diff total, verás cosas que escribiendo codigo no nos damos cuenta
+- Revisa el issue de nuevo ¿completas todos los requisitos?
+- Algun drawback importante que pueda tener un fork si se mergea esto?
+- Tests… hemos cubierto todos los escenarios posibles? hemos roto algunos otros en el proceso (travis nos ayuda en esto)? 
+- Description del PR… ¿puede alguien con leerse el issue y el description comprender como se ha solucionado el problema?
+- Commits ¿explican lo que se esta cambiando y porque? ¿podríamos escribir el PR description sólo mencionando commit hashes? (un ejemplo de PR haciendo referencias a commit hashes https://github.com/consul/consul/pull/2285)
+ 
+- ¿Hemos explorado otras alternativas de implementación? ¿porque las hemos descartado? A veces no comentar esto conlleva comentarios en el PR preguntando por ello… podemos adelantarnos. Otras conlleva falta de confianza en que se ha dado suficiente tiempo a pensar en la solución… la confianza es clave en mayusculas a la hora de aceptar PR’s por desgracia.
