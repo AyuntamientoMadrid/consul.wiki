@@ -1,5 +1,7 @@
 ## ⚠️  THIS IS A DRAFT!
 
+https://dev.to/mporam/good-code-reviews-43kk
+
 Tengo que escribir un checklist de pasos para crear y revisar un PR, pero en general creo que sabeis la mayoría:
 - Revisa con rubocop los ficheros que has tocado (mejor si es sólo las lineas que has modificado
 - Revisa el Diff total, verás cosas que escribiendo codigo no nos damos cuenta
