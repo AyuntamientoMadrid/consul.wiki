@@ -10,6 +10,7 @@ Tengo que escribir un checklist de pasos para crear y revisar un PR, pero en gen
 - Revisa el issue de nuevo ¿completas todos los requisitos?
 - Algun drawback importante que pueda tener un fork si se mergea esto?
 - Tests… hemos cubierto todos los escenarios posibles? hemos roto algunos otros en el proceso (travis nos ayuda en esto)? 
+- Titulo del PR... Hay que rellenarlo, no vale el nombre autocompletado por github con el nombre de la rama! Debe ser descriptivo, como para entrar en el Changelog y ser entendible por cualquiera que esta ocurriendo.
 - Description del PR… ¿puede alguien con leerse el issue y el description comprender como se ha solucionado el problema?
 - Commits ¿explican lo que se esta cambiando y porque? ¿podríamos escribir el PR description sólo mencionando commit hashes? (un ejemplo de PR haciendo referencias a commit hashes https://github.com/consul/consul/pull/2285)
  
