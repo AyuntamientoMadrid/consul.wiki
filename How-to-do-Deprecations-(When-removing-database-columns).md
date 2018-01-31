@@ -1,7 +1,9 @@
 Whenever we're going to remove columns from the database, we need to be aware that consul is being used on many forks that may loose data on those columns "by surprise". If we're not using anymore those columns the correct procedure is to:
 
-1- Totally avoid using them anymore on this PR (I suppose that's the case so 👍 )
-2- Add in the "Warning" section of this PR that the Changelog for next release (v0.13) should include a *Deprecation* warning about the usage of those two columns. (Best would be to directly include yourself that reference but the designated manager will do it if you just add the notice)
+1. Totally avoid using them anymore on this PR (I suppose that's the case so 👍 )
+
+2. Add in the "Warning" section of this PR that the Changelog for next release (v0.13) should include a *Deprecation* warning about the usage of those two columns. (Best would be to directly include yourself that reference but the designated manager will do it if you just add the notice)
+
 3. This first PR should include a rake task to migrate (if needed) the values, and state that on the Changelog at the deprecation section as well.
 
 4. Create a *separate PR*, and clearly state that it should not be merged until 2 releases in the future (that's relesae v0.14) and on it we'll just include that migration that removes the columns. At the changelog it will be included as a simple change with a reference the first PR for extra contents and "reminder" that if the rake task hasn't been ran yet, before updating up to v0.14 its a good idea to do it
