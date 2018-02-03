@@ -1,5 +1,8 @@
 Welcome to the Madrid's Consul wiki!
 
+# Flaky Tests issue template
+https://github.com/ayuntamientomadrid/consul/issues/new?template=flakies.md
+
 ## Test localhost on mobile/tablet
 
 1. Check your computer IP (i.e. 192.168.1.1)
@@ -82,29 +85,3 @@ git merge consul/master
 
 ## Refresh sitemap
 `rake sitemap:refresh:no_ping`
-
-## Ask for help to IAM (Informática Ayuntamiento de Madrid)
-
-### Regarding databases:
-  admindb@madrid.es
-
-### Regarding new requests
-  iampeticiones@madrid.es
-
-### Regarding adding public ssh keys to servers
-  servidorvirtualiam@madrid.es
-  with carbon copy to tecnoiamwebsolicitud@madrid.es
-
-### Regarding malfunctions
-  Centro de atención de Incidencias de Informática y Comunicaciones del Ayuntamiento de Madrid (SICAM) 
-  
-  ```
-  Phone: 
-  33033 if calling from within a Government building
-  915133033 if calling from outside a Government building
-
-  Officing hours:
-  07:30 - 22.00 Monday to Friday
-
-  You will need your AYRE username and our office's phone number: 91 480 21 79
-  ```
