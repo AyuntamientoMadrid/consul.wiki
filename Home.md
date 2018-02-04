@@ -1,7 +1,7 @@
 Welcome to the Madrid's Consul wiki!
 
 ## Flaky Tests issue template
-https://github.com/ayuntamientomadrid/consul/issues/new?template=flakies.md&title=Flaky%20spec:%20&labels=Flaky%20spec,PRs-welcome
+https://github.com/ayuntamientomadrid/consul/issues/new?template=flakies.md&title=Flaky%20spec:%20&labels=Flaky%20spec,PRs-welcome&project=Roadmap
 
 ## Test localhost on mobile/tablet
 
