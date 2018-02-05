@@ -1,7 +1,7 @@
 Welcome to the Madrid's Consul wiki!
 
-## Flaky Tests issue template
-https://github.com/ayuntamientomadrid/consul/issues/new?template=flakies.md&title=Flaky%20spec:%20&labels=Flaky%20spec,PRs-welcome&project=Roadmap
+## Flaky Tests handling:
+https://github.com/AyuntamientoMadrid/consul/wiki/How-to-handle-flaky-specs
 
 ## Test localhost on mobile/tablet
 
@@ -46,12 +46,12 @@ To deploy an specific branch to an ENV:
 cap ENV deploy branch=BRANCH_NAME
 ```
 
-## Execute Rakes on servers
+## Execute Rake tasks on servers
 ```bash
 bin/rake csv:export RAILS_ENV=preproduction
 ```
 
-## Execute Rails Console
+## Execute Rails Console on server
 ```bash
 ssh decidepre
 cd participacion/current
