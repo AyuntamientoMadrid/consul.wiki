@@ -21,3 +21,19 @@ Open a new issue using the template https://github.com/ayuntamientomadrid/consul
 - Append to existing `Flaky spec: ` **title** the failing test name `Poll Officing Officing dashboard available for multiple sessions` so it will be easy to find in the future.
 - Search at travis build `Randomized with seed`, copy that seed number and at the PR description replace **`FILL_WITH_RANDOM_SEED`** with the number
 - Replace **FILL_WITH_FAILURE_REPORT** at the PR description with the complete failure (like the example code used at the beginning of this list)
+
+
+### 4. Once we have a PR
+Check the template questions have been answered:
+ - Explain why the test is flaky, or under which conditions/scenario it fails randomly
+ - Explain why your PR fixes it
+If not, please doubt the solution isn't a placebo.
+
+Unless its pretty clear why the failure happened and that the fix its 100% effective... Comment on the PR saying "All flakies" (if there are some) and "Restarting travis build #1" and restart the travis build 
+
+Repeat the Comment & Restart 2-5 times (if we have the time, better to be sure than having a flakie issue reopened in the future)
+
+### 5. Once the PR is approved and merged
+Remember the author to `Create a backport PR to consul/consul when the fixing PR is approved` as stated in the issue template. Better with a comment on the issue after PR approval and merge.
+
+### 6. Close issue but keep an eye on every failing travis build for reactivation of the flaky
