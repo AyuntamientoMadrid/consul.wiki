@@ -21,5 +21,6 @@ https://help.github.com/articles/about-git-rebase/
 
 - Incluyes una migracion que borra columnas o tablas de la bbdd? Has planeado hacer correctamente la deprecación de esos elementos previamente? https://github.com/AyuntamientoMadrid/consul/wiki/How-to-do-Deprecations-(When-removing-database-columns)
 
-- Incluyes algun valor en settings nuevo? Deben aparecer también en seeds.rb y dev_seeds.rb
+- Incluyes algun valor en settings nuevo? Deben aparecer también en seeds.rb y dev_seeds.rb. Crea una rake para darle un valor inicial si es necesario.
+
 - Deberíamos crear/alterar seeds.rb y/o dev_seeds.rb para poder probar esta funcionalidad/cambio en local?
