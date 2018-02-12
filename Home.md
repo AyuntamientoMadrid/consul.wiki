@@ -85,3 +85,7 @@ git merge consul/master
 
 ## Refresh sitemap
 `rake sitemap:refresh:no_ping`
+
+## Download server logs to your machine
+`scp deploy@decidepro:~/participacion/current/log/production.log ~/your_local_directory`
+
