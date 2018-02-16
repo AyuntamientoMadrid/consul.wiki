@@ -12,12 +12,12 @@ https://github.com/AyuntamientoMadrid/consul/wiki/How-to-handle-flaky-specs
 ## Upload file to shared folder across preproduction or production servers
 
 For a given FILENAME, FOLDERS structure, and ENV (decidepre/decidepro)
-1. Create the FOLDERS structure
+1. SSH into the server and navigate into shared files folder:
 ```bash
 ssh ENV
 cd participacion/shared/public/system
-mkdir FOLDERS
 ```
+Maybe create additional `FOLDERS` inside that directory?
 
 2. Upload file 
 ```bash
