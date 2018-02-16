@@ -24,6 +24,8 @@ mkdir FOLDERS
 scp FILENAME.pdf deploy@ENV:/aytomad/app/participa/participacion/shared/public/system/FOLDERS/FILENAME.pdf
 ```
 
+3. Get the url... something like https://decide.madrid.es/system/FOLDERS/FILENAME.pdf
+
 ## Deploy
 
 If you get an error while trying to ssh a server or do a capistrano deployment, you may have to ssh the proxy again:
