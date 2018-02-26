@@ -1,4 +1,4 @@
-This is how I've configured [Trailer App](https://ptsochantaris.github.io/trailer/) to work efficiently at Consul & Madrid.
+This is how I've configured [Trailer App](https://ptsochantaris.github.io/trailer/) to work efficiently at Consul & Madrid. Remember *The token you create on GitHub must contain all the repo permissions as well as the read:org permission.*
 
 ## Repositories
 Disable all issues by selecting at "Set all issues" the "Hide" option, then "Set all PRs" to "Participated". That way you won't be bothered with PR's where you are not involved (author/mention/reviewer) etc..
