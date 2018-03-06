@@ -4,7 +4,6 @@ https://dev.to/mporam/good-code-reviews-43kk
 
 https://medium.freecodecamp.org/why-i-changed-the-way-i-think-about-code-quality-88c5d8d57e68
 
-Tengo que escribir un checklist de pasos para crear y revisar un PR, pero en general creo que sabeis la mayoría:
 - Revisa con rubocop los ficheros que has tocado (mejor si es sólo las lineas que has modificado
 - Revisa el Diff total, verás cosas que escribiendo codigo no nos damos cuenta
 - Revisa el issue de nuevo ¿completas todos los requisitos?
@@ -15,6 +14,9 @@ Tengo que escribir un checklist de pasos para crear y revisar un PR, pero en gen
 - Commits ¿explican lo que se esta cambiando y porque? ¿podríamos escribir el PR description sólo mencionando commit hashes? (un ejemplo de PR haciendo referencias a commit hashes https://github.com/consul/consul/pull/2285) Usa git rebase si es necesario, o un simple git reset master y volver a recrear la historia con commits 
 https://help.github.com/articles/about-git-rebase/
  
+- Si estas haciendo un Refactor necesario para acomodar las nuevas funcionalidades o cambios, que podría ser entendido de forma independiente... es preferible hacer una PR previa con ese refactor:
+    - Cuando alguien quiera revisar en el futuro los cambios importantes (el objetivo de la PR actual) no va a tener que leer/entender el refactors… si no esta relacionado (podría haber sido hecho hace meses) no debería estar asociado.
+	- Divide en dos la carga de revisión (los objetivos a los que hay que prestar atención y evaluar si se cumplen)
 - ¿Hemos explorado otras alternativas de implementación? ¿porque las hemos descartado? A veces no comentar esto conlleva comentarios en el PR preguntando por ello… podemos adelantarnos. Otras conlleva falta de confianza en que se ha dado suficiente tiempo a pensar en la solución… la confianza es clave en mayusculas a la hora de aceptar PR’s por desgracia.
 
 - Obviamente rellenar el PR template (esta ahi como guia para ayudarte a recordar todas las preguntas que tiene un Reviewer) y tambien el Title (no autorellenar con el texto del primer commit ni tampoco con el nombre del autor!)
