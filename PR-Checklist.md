@@ -26,5 +26,6 @@ https://help.github.com/articles/about-git-rebase/
 - Incluyes algun valor en settings nuevo? Deben aparecer también en seeds.rb y dev_seeds.rb. Crea una rake para darle un valor inicial si es necesario.
 
 - Deberíamos crear/alterar seeds.rb y/o dev_seeds.rb para poder probar esta funcionalidad/cambio en local?
+- Si estas usando Date/Time/DateTime asegurate de que usas correctamente la zona horaria. En vez de `Date.new(...` usa `Time.zone.local(...` con un `.to_date` al final si es necesario usar fechas (así evitamos problemas con cambios de TimeZone)
 
 - Has revisado las Coding guides? https://github.com/AyuntamientoMadrid/consul/wiki/Coding-Guides (en desarrollo)
