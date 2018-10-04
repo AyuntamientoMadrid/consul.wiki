@@ -112,3 +112,4 @@ Officing hours:
 07:30 - 22.00 Monday to Friday
 
 You will need your AYRE username and our office's phone number: 91 480 21 79
+The name of our application is "Participación Ciudadana"
