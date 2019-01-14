@@ -91,7 +91,7 @@ git merge consul/master
 ## Download server logs to your machine
 `scp deploy@decidepro:~/participacion/current/log/production.log ~/your_local_directory`
 
-Ask for help to IAM (Informática Ayuntamiento de Madrid)
+## How to contact IAM (Informática Ayuntamiento de Madrid):
 Regarding databases:
 admindb@madrid.es
 
@@ -101,14 +101,14 @@ iampeticiones@madrid.es
 Regarding adding public ssh keys to servers
 servidorvirtualiam@madrid.es with carbon copy to tecnoiamwebsolicitud@madrid.es
 
-Regarding malfunctions
+## Regarding malfunctions
 Centro de atención de Incidencias de Informática y Comunicaciones del Ayuntamiento de Madrid (SICAM)
 
-Phone: 
+SICAM's Phone: 
 33033 if calling from within a Government building
 915133033 if calling from outside a Government building
 
-Officing hours:
+SICAM's Officing hours:
 07:30 - 22.00 Monday to Friday
 
 You will need your AYRE username and our office's phone number: 91 480 21 79
