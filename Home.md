@@ -105,8 +105,8 @@ servidorvirtualiam@madrid.es with carbon copy to tecnoiamwebsolicitud@madrid.es
 Centro de atención de Incidencias de Informática y Comunicaciones del Ayuntamiento de Madrid (SICAM)
 
 SICAM's Phone: 
-33033 if calling from within a Government building
-915133033 if calling from outside a Government building
+- 33033 if calling from within a Government building
+- 915133033 if calling from outside a Government building
 
 SICAM's Officing hours:
 07:30 - 22.00 Monday to Friday
